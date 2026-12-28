@@ -98,9 +98,20 @@ GitHub Pages automatically deploys the updated website.
 
 ## 👨‍💻 Featured Projects
 
+### Web Development
 - Online Voting System
-- Intelligent Candidate Role Match Optimization
-- Intelligent Credit Card Fraud Detection and Real-Time Transaction Monitoring System Using Deep Learning
+
+### Artificial Intelligence & Machine Learning
+- Intelligent Candidate Role Match Optimization via Transformer-Based Text Parsing
+- Intelligent Credit Card Fraud Detection and Real-Time Transaction Monitoring System Using Deep Learning (In Progress)
+- Multimodal Biometric Authentication System Using Face and Gait Recognition
+
+### Internet of Things (IoT)
+- Smart Irrigation System Using IoT
+
+### Android Application Development
+- TaskMint – Android Application Using Kotlin
+- Cash Monkey – Android Application Using Kotlin
 
 ## 📬 Connect With Me
 

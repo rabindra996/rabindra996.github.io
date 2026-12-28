@@ -1,28 +1,113 @@
-# Rabindra Kumar Manna – Personal Portfolio
-A customized version of Varad Bhogayata's MIT-licensed portfolio template. The
-teal hero, sidebar, section headers and card-based layout are retained. This
-version uses local CSS and JavaScript for offline operation, with no tracking.
 
-## Run in VS Code
-1. Extract the ZIP.
-2. In VS Code choose File > Open Folder and select the extracted portfolio folder.
-3. Install the optional Live Server extension, right-click index.html and select
-   Open with Live Server. Alternatively open index.html directly in a browser.
-4. Or in the VS Code terminal run `python -m http.server 8000` and visit
-   http://localhost:8000.
+# 🌐 Personal Portfolio Website
 
-## Customize
-- Edit personal and project details in index.html.
-- Replace assets/img/profile.png with a square image of your own (PNG).
-- Replace assets/resume/Rabindra_Kumar_Manna_Resume.pdf with an updated
-  public-facing resume that excludes sensitive information.
-- Edit assets/css/style.css for original template styles and
-  assets/css/portfolio.css for offline/responsive adaptations.
-- Project graphic illustrations are conceptual, not screenshots or demos.
-  Add genuine project details, screenshots and repository links as available.
-- Python Full Stack internship title/provider are user-confirmed; its dates and
-  specifics are not included because they were not supplied.
-- The fraud monitoring project is labeled in progress.
+## Rabindra Kumar Manna
 
-No framework installation, npm or database is needed. External social links
-and mail actions work when the device is online. Keep the included MIT LICENSE.
+A modern, responsive personal portfolio website showcasing my technical skills, education, internships and software development projects. Designed with a premium glassmorphism theme and interactive animations.
+
+## 🚀 Live Website
+
+🔗 [Visit My Portfolio](https://rabindra996.github.io/)
+
+## ✨ Features
+
+- Modern Glassmorphism UI
+- Animated Gradient Background
+- Dynamic Typing Animation
+- Smooth Scrolling and Scroll Reveal Animation
+- Interactive Project Cards
+- Animated Profile Photo
+- Responsive Desktop and Mobile Design
+- Downloadable Resume
+- GitHub and LinkedIn Integration
+
+## 🛠️ Technologies Used
+
+- HTML5
+- CSS3
+- JavaScript
+- Typed.js
+- Git and GitHub
+- GitHub Pages
+- Visual Studio Code
+
+## 📂 Project Structure
+
+```text
+portfolio/
+├── assets/
+│   ├── css/
+│   ├── img/
+│   ├── js/
+│   ├── resume/
+│   └── vendor/
+├── index.html
+├── LICENSE
+├── .gitignore
+└── README.md
+```
+
+## 💻 Run Locally
+
+### 1. Clone the repository
+
+```bash
+git clone https://github.com/rabindra996/rabindra996.github.io.git
+```
+
+### 2. Open the project folder
+
+```bash
+cd rabindra996.github.io
+```
+
+### 3. Open in VS Code
+
+```bash
+code .
+```
+
+### 4. Start the website
+
+Install the Live Server extension in VS Code.
+
+Right-click on `index.html` and select **Open with Live Server**.
+
+## 🌍 Deployment Process
+
+This portfolio is hosted using GitHub Pages.
+
+1. Create a public GitHub repository.
+2. Initialize Git in the project folder.
+3. Add and commit the project files.
+4. Push the code to the main branch.
+5. Navigate to Settings → Pages.
+6. Select Deploy from a branch.
+7. Select main and / (root).
+8. Save the configuration.
+
+## 🔄 Update the Website
+
+```bash
+git add .
+git commit -m "Updated portfolio"
+git push origin main
+```
+
+GitHub Pages automatically deploys the updated website.
+
+## 👨‍💻 Featured Projects
+
+- Online Voting System
+- Intelligent Candidate Role Match Optimization
+- Intelligent Credit Card Fraud Detection and Real-Time Transaction Monitoring System Using Deep Learning
+
+## 📬 Connect With Me
+
+- GitHub: https://github.com/rabindra996
+- LinkedIn: https://www.linkedin.com/in/rabindra-kumar-manna
+- Portfolio: https://rabindra996.github.io/
+
+## 📄 License and Credits
+
+Customized from the MIT-licensed Varad Bhogayata portfolio template. See the LICENSE file for details.

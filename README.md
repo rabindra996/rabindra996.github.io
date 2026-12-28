@@ -5,7 +5,7 @@
 
 A modern, responsive personal portfolio website showcasing my technical skills, education, internships and software development projects. Designed with a premium glassmorphism theme and interactive animations.
 
-## 🚀 Live Website
+##  Live Website
 
 🔗 [Visit My Portfolio](https://rabindra996.github.io/)
 
